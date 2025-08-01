@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nunito:wght@300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  body {
+    @apply bg-beige-50 text-gray-900 font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-beige-500 to-beige-600 text-white px-6 py-3 rounded-lg font-medium hover:from-beige-600 hover:to-beige-700 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-1;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-beige-700 px-6 py-3 rounded-lg font-medium border border-beige-300 hover:bg-beige-50 transition-all duration-200 shadow-md hover:shadow-lg;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-lg border border-beige-100 p-6;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-beige-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-beige-400 focus:border-transparent transition-all duration-200;
+  }
+}
